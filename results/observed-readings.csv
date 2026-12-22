@@ -1,0 +1,7 @@
+condition,temperature_c,relative_humidity_percent,mq135_raw_adc,reported_fan
+Within limits,31.00,67.40,63,OFF
+Within limits,31.10,67.30,59,OFF
+Within limits,31.10,67.20,53,OFF
+Elevated humidity,26.60,74.60,266,ON
+Elevated humidity,26.50,74.30,256,ON
+Elevated humidity,26.60,74.10,192,ON
